@@ -37,7 +37,7 @@ const LanguageSelector = () => {
                 aria-label="Languages"
             >
                 <Badge className="position: absolute -top-4 -left-2 font-normal">
-                    BETA
+                    زبان
                 </Badge>
                 <SelectValue placeholder="Select a language" />
             </SelectTrigger>

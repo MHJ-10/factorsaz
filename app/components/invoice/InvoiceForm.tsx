@@ -31,8 +31,9 @@ import {
 
 // Contexts
 import { useTranslationContext } from "@/contexts/TranslationContext";
+import { cn } from "@/lib/utils";
 
-const InvoiceForm = () => {
+const InvoiceForm = ({ className }: { className?: string }) => {
     const { _t } = useTranslationContext();
 
     const { control } = useFormContext();
@@ -52,7 +53,7 @@ const InvoiceForm = () => {
     }, [invoiceNumber]);
 
     return (
-        <div className={`xl:w-[55%]`}>
+        <div className={cn("", className)}>
             <Card>
                 <CardHeader>
                     <div className="flex gap-3">
@@ -70,7 +71,7 @@ const InvoiceForm = () => {
                     <CardDescription>{_t("form.description")}</CardDescription>
                 </CardHeader>
                 <CardContent>
-                    <div className="space-y-8">
+                    <div className="space-y-8 ">
                         <Wizard>
                             <WizardStep>
                                 <div className="flex gap-x-20 gap-y-10">

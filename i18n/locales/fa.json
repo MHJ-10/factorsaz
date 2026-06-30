@@ -1,0 +1,123 @@
+{
+    "form": {
+        "title": "فاکتور",
+        "description": "ایجاد فاکتور",
+        "newInvBadge": "فاکتور جدید",
+        "wizard": {
+            "fromAndTo": "فرستنده و گیرنده",
+            "invoiceDetails": "جزئیات فاکتور",
+            "lineItems": "اقلام فاکتور",
+            "paymentInfo": "اطلاعات پرداخت",
+            "summary": "خلاصه",
+            "next": "بعدی",
+            "back": "قبلی"
+        },
+        "steps": {
+            "fromAndTo": {
+                "billFrom": "مشخصات فرستنده",
+                "billTo": "مشخصات گیرنده",
+                "name": "نام",
+                "address": "آدرس",
+                "zipCode": "کد پستی",
+                "city": "شهر",
+                "country": "کشور",
+                "email": "ایمیل",
+                "phone": "شماره تماس",
+                "addCustomInput": "افزودن فیلد سفارشی",
+                "sender": "فرستنده",
+                "receiver": "گیرنده"
+            },
+            "invoiceDetails": {
+                "heading": "جزئیات فاکتور",
+                "invoiceLogo": {
+                    "label": "لوگوی فاکتور",
+                    "placeholder": "برای بارگذاری تصویر کلیک کنید"
+                },
+                "invoiceNumber": "شماره فاکتور",
+                "issuedDate": "تاریخ صدور",
+                "dueDate": "تاریخ سررسید",
+                "currency": "واحد پول"
+            },
+            "lineItems": {
+                "heading": "اقلام",
+                "item": "ردیف",
+                "name": "نام",
+                "quantity": "تعداد",
+                "rate": "قیمت واحد",
+                "total": "جمع",
+                "description": "توضیحات",
+                "addNewItem": "افزودن قلم جدید",
+                "removeItem": "حذف قلم"
+            },
+            "paymentInfo": {
+                "heading": "اطلاعات پرداخت",
+                "bankName": "نام بانک",
+                "accountName": "نام صاحب حساب",
+                "accountNumber": "شماره حساب"
+            },
+            "summary": {
+                "heading": "خلاصه",
+                "signature": {
+                    "heading": "امضا",
+                    "placeholder": "برای افزودن امضا کلیک کنید",
+                    "description": "یک روش برای افزودن امضا به فاکتور انتخاب کنید",
+                    "draw": "رسم",
+                    "type": "تایپ",
+                    "upload": "بارگذاری"
+                },
+                "additionalNotes": "توضیحات تکمیلی",
+                "paymentTerms": "شرایط پرداخت",
+                "discount": "تخفیف",
+                "tax": "مالیات",
+                "shipping": "هزینه ارسال",
+                "subTotal": "جمع جزء",
+                "totalAmount": "مبلغ کل",
+                "includeTotalInWords": "نمایش مبلغ به حروف؟",
+                "yes": "بله",
+                "no": "خیر"
+            }
+        }
+    },
+    "actions": {
+        "title": "عملیات",
+        "description": "عملیات و پیش‌نمایش",
+        "loadInvoice": "بارگذاری فاکتور",
+        "exportInvoice": "خروجی فاکتور",
+        "newInvoice": "فاکتور جدید",
+        "generatePdf": "ایجاد PDF",
+        "pdfView": "نمایش PDF",
+        "resetForm": "بازنشانی فرم",
+        "livePreview": "پیش‌نمایش زنده"
+    },
+    "footer": {
+        "developedBy": "توسعه داده شده توسط"
+    },
+    "voiceInput": {
+        "voiceInput": "ورودی صوتی",
+        "tooltip": "با استفاده از تشخیص گفتار، اقلام فاکتور را سریع‌تر اضافه کنید",
+        "title": "ورودی صوتی برای اقلام فاکتور",
+        "description": "روی دکمه میکروفون کلیک کنید و شروع به صحبت کنید. سیستم به‌صورت خودکار اطلاعات اقلام را تشخیص داده و پردازش می‌کند.",
+        "notSupported": "مرورگر شما از تشخیص گفتار پشتیبانی نمی‌کند. لطفاً از مرورگر Chrome استفاده کنید.",
+        "error": "خطا در تشخیص گفتار",
+        "microphoneDenied": "لطفاً دسترسی به میکروفون را فعال کرده و دوباره تلاش کنید.",
+        "noMicrophone": "هیچ دستگاه میکروفونی شناسایی نشد.",
+        "networkError": "خطا در اتصال شبکه، لطفاً اتصال اینترنت خود را بررسی کنید.",
+        "initFailed": "راه‌اندازی تشخیص گفتار با شکست مواجه شد.",
+        "startFailed": "شروع تشخیص گفتار ناموفق بود، لطفاً دوباره تلاش کنید.",
+        "emptyText": "ابتدا مقداری محتوای صوتی ضبط کنید.",
+        "noItemsParsed": "هیچ اطلاعاتی از اقلام شناسایی نشد. لطفاً دوباره تلاش کنید.",
+        "browserHint": "مرورگر از تشخیص گفتار پشتیبانی نمی‌کند.",
+        "useChrome": "لطفاً برای استفاده از تشخیص گفتار از مرورگر Chrome استفاده کنید یا متن را به‌صورت دستی در کادر زیر وارد کنید.",
+        "manualInput": "ورود متن دستی",
+        "manualPlaceholder": "مثال: سیب ۳ عدد قیمت ۵۰ هزار تومان، لپ‌تاپ ۲ عدد قیمت ۸۰ میلیون تومان",
+        "listening": "در حال گوش دادن...",
+        "transcript": "متن تشخیص داده‌شده",
+        "clear": "پاک کردن",
+        "continueRecording": "ادامه ضبط",
+        "parse": "پردازش اقلام",
+        "parsedItems": "نتایج پردازش",
+        "item": "قلم",
+        "cancel": "انصراف",
+        "confirm": "تأیید و افزودن"
+    }
+}

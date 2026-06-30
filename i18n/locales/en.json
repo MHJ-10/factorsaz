@@ -85,7 +85,9 @@
         "exportInvoice": "Export Invoice",
         "newInvoice": "New Invoice",
         "generatePdf": "Generate PDF",
-        "pdfView": "PDF View"
+        "pdfView": "PDF View",
+        "livePreview": "Live Preview",
+        "resetForm": "Reset Form"
     },
     "footer": {
         "developedBy": "Developed by"

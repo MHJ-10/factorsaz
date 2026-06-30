@@ -21,19 +21,9 @@ const BaseNavbar = () => {
     return (
         <header className="lg:container z-[99]">
             <nav>
-                <Card className="flex flex-wrap justify-between items-center px-5 gap-5">
-                    <Link href={"/"}>
-                        <Image
-                            src={Logo}
-                            alt="Invoify Logo"
-                            width={190}
-                            height={100}
-                            loading="eager"
-                            style={{ height: "auto" }}
-                        />
-                    </Link>
+                <Card className="flex h-20 flex-wrap justify-between items-center px-5 gap-5">
                     {/* ? DEV Only */}
-                    {devEnv && <DevDebug />}
+                    {/* {devEnv && <DevDebug />} */}
                     <LanguageSelector />
                     <ThemeSwitcher />
                 </Card>
